@@ -1,0 +1,16 @@
+pyttsx3
+Speech Recognition
+Eel
+Time-python
+pysqlite3
+python-csv
+os
+re
+pipe
+struct
+subprocess
+webbrowser
+playsound
+pyaudio
+pyautogui
+pywhatkit
